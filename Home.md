@@ -30,11 +30,17 @@ chmod +x shadowsocks-libev-debian.sh
 安装完成后，脚本提示如下：
 
 Congratulations, shadowsocks-libev install completed!
+
 Your Server IP:your_server_ip
+
 Your Server Port:your_server_port
+
 Your Password:your_password
+
 Your Local IP:127.0.0.1
+
 Your Local Port:1080
+
 Your Encryption Method:aes-256-cfb
 
 Welcome to visit:http://teddysun.com/357.html
